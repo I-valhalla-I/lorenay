@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual é o nome verdadeiro do Homem de Ferro?",
+    "opcoes": [
+      "Clark Kent",
+      "Bruce Wayne",
+      "Tony Stark",
+      "Peter Parker"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual é o alter ego do Batman?",
+    "opcoes": [
+      "Clark Kent",
+      "Bruce Wayne",
+      "Tony Stark",
+      "Peter Parker"
+    ],
+    "correta": 1
+  },
+  {
+    "id": 3,
+    "pergunta": "Qual elemento químico é representado pelo símbolo 'Au'?",
+    "opcoes": [
+      "Prata",
+      "Alumínio",
+      "Ouro",
+      "Oxigênio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual é o maior planeta do nosso sistema solar?",
+    "opcoes": [
+      "Terra",
+      "Marte",
+      "Júpiter",
+      "Saturno"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 5,
+    "pergunta": "Quem pintou a Mona Lisa?",
+    "opcoes": [
+      "Vincent van Gogh",
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Claude Monet"
+    ],
+    "correta": 1
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual é a capital do Brasil?",
+    "opcoes": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Salvador"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual é o maior oceano do mundo?",
+    "opcoes": [
+      "Pacífico",
+      "Atlântico",
+      "Índico",
+      "Ártico"
+    ],
+    "correta": 0
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual é o maior oceano do mundo?",
+    "opcoes": [
+      "Atlântico",
+      "Índico",
+      "Pacífico",
+      "Ártico"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 9,
+    "pergunta": "Qual é o maior oceano do mundo?",
+    "opcoes": [
+      "Pacífico",
+      "Atlântico",
+      "Índico",
+      "Ártico"
+    ],
+    "correta": 0
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual é o maior oceano do mundo?",
+    "opcoes": [
+      "Oceano Atlântico",
+      "Oceano Índico",
+      "Oceano Pacífico",
+      "Oceano Ártico"
+    ],
+    "correta": 2
+  },
+  {
+    "id": 11,
+    "pergunta": "Qual é o maior oceano do mundo?",
+    "opcoes": [
+      "Oceano Pacífico",
+      "Oceano Atlântico",
+      "Oceano Índico",
+      "Oceano Ártico"
+    ],
+    "correta": 0
+  },
+  {
+    "pergunta": "Qual é a capital dos Estados Unidos?",
+    "opcoes": [
+      "Washington D.C.",
+      "Nova York",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "correta": 0,
+    "id": 12,
+    "pontos": 1
+  },
+  {
+    "pergunta": "Qual é o esporte mais popular do mundo?",
+    "opcoes": [
+      "Futebol",
+      "Basquete",
+      "Tênis",
+      "Vôlei"
+    ],
+    "correta": 0,
+    "id": 13,
+    "pontos": 1
+  }
+]
